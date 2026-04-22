@@ -1,0 +1,2 @@
+# Convert-raster-images-into-clean-SVG-vector-graphics-using-PHP-and-Potrace.
+Image to SVG Vector Converter is a lightweight and efficient web-based tool built with PHP that converts raster images (JPG, PNG, BMP) into scalable vector SVG using the powerful Potrace engine.  This project is designed for designers, developers, and creators who need high-quality vector outputs for logos, illustrations, and print-ready graphics.
